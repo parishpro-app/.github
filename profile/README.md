@@ -33,6 +33,7 @@ development begins. This is a great time to get involved.
 
 - Browse open issues on our [project board](https://github.com/orgs/parishpro-app/projects/1)
 - Read the [meta repo](https://github.com/parishpro-app/meta) to understand the project before contributing
+- Join the conversation on [Discord](https://discord.gg/DubATk2PKq)
 - All skill levels welcome - planning, design, frontend, backend, and documentation
 
 ## License
